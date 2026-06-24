@@ -1,0 +1,7 @@
+{
+  "captured_at": "2026-06-24T06:28:09Z",
+  "green_tests": [
+    "TestAdd"
+  ],
+  "test_command": "go test -v ./..."
+}

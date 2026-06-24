@@ -1,0 +1,21 @@
+{
+  "trigger": "bind",
+  "status": "skipped",
+  "skipped": true,
+  "skipReason": "engine already initialized for current skill-pack version",
+  "attemptedAt": "2026-06-24T08:47:34Z",
+  "completedAt": "2026-06-24T08:47:34Z",
+  "workingDirectory": "D:\\working\\gate-sandbox",
+  "install": {
+    "installedPaths": null,
+    "skippedPaths": null,
+    "errors": null
+  },
+  "steps": [
+    {
+      "step": "bind_gate",
+      "outcome": "skipped",
+      "detail": "current skill pack and tooling status already present"
+    }
+  ]
+}
