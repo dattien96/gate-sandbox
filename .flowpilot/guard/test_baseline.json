@@ -1,0 +1,11 @@
+{
+  "captured_at": "2026-06-25T06:31:24Z",
+  "green_tests": [
+    "TestAdd",
+    "TestSubtract"
+  ],
+  "test_command": "go test -v ./...",
+  "head_sha": "d9896e95dc02f646ca619bd9f9512ec6580a2dd6",
+  "dirty": true,
+  "suite_passed": true
+}
