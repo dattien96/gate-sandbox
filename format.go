@@ -10,3 +10,16 @@ func Sign(n int) string {
 	}
 	return ""
 }
+
+// Clamp constrains n to the inclusive [lo, hi] range. If lo > hi the bounds are
+// used as given (no validation); callers must pass a sane range themselves.
+func Clamp(n, lo, hi int) int {
+	if n < lo {
+		return lo
+	}
+	if n > hi {
+		return hi
+	}
+	return n
+}
+
