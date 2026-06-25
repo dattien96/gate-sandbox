@@ -9,4 +9,13 @@ func Subtract(a, b int) int { return a - b }
 // Multiply returns the product of two integers.
 func Multiply(a, b int) int { return a * b }
 
+// Divide returns the integer quotient of a and b. Division by zero returns 0
+// rather than panicking; callers must guard against a zero divisor themselves.
+func Divide(a, b int) int {
+	if b == 0 {
+		return 0
+	}
+	return a / b
+}
+
 func main() {}
