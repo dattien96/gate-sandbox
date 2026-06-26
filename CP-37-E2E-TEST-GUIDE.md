@@ -60,7 +60,8 @@ to bind the project and follow the steps.
 
 > Summarizer model override (optional): set `FLOWPILOT_SUMMARIZER_MODEL` before launching the runner to use a different cheap model. If no Claude account/CLI is reachable, the summarizer falls back to a deterministic heuristic — chats and handoffs still work, just with a simpler summary.
 
-> **Inspect the real injected prompt (on by default).** Every turn logs the fully-composed prompt and writes it to `D:\working\gate-sandbox\.flowpilot\runs\<runId>\prompt-<turnId>.txt`, with the latest always at `.flowpilot\runs\last-prompt.txt` — no env var needed. Open `last-prompt.txt` after a turn to confirm the `## Prior work on …` / `## Prior discussion on …` blocks were injected. (This captures the injection-seam output; the provider adapter prepends selected-skill content on top of it.) To turn it off, set `FLOWPILOT_LOG_PROMPT=0`.
+> **Inspect the real injected prompt (on by default).** Every turn logs the fully-composed prompt and writes it under the **FlowPilot tool workspace** (where the runner runs — *not* inside this target project), namespaced by project id:
+> `<flowpilot-runner-workspace>\.flowpilot\runs\<projectId>\<runId>\prompt-<turnId>.txt`, with the latest at `…\.flowpilot\runs\<projectId>\last-prompt.txt`. No env var needed. Open `last-prompt.txt` to confirm the `## Prior work on …` / `## Prior discussion on …` blocks were injected. (Captures the injection-seam output; the adapter prepends selected-skill content on top.) Disable with `FLOWPILOT_LOG_PROMPT=0`.
 
 ## 2. Bind the project
 
