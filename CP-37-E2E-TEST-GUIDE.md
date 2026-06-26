@@ -30,7 +30,11 @@ to bind the project and follow the steps.
 | `.flowpilot/ledger/chat_summary.ndjson` | 2 `calc-core` + 1 `calc-format` seeded discussion summaries | injected "Prior discussion" |
 | `.flowpilot/settings/gate-config.json` | `gate_mode: enforce` | the feature-key gate reprompts (not warn-only) |
 
-> Resolution cues: a prompt mentioning **divide / arithmetic / multiply** → `calc-core`; a prompt mentioning **format / Sign / Clamp / number formatting** → `calc-format`.
+> **Prompt wording matters.** Feature resolution needs a score ≥ 5, so a prompt must contain a distinctive feature keyword (or the key itself), not just the bare word "calc". Use:
+> - `calc-core` ← include **arithmetic** / **multiply** / **divide** / **operations** (e.g. "the calc-core arithmetic divide").
+> - `calc-format` ← include **number** / **formatting** / **format** / **Sign** / **Clamp**.
+>
+> A vague prompt like "improve calc" resolves to nothing (no block injected) — that is correct behavior, not a bug. The junk keys from the sandbox's early scratch commits have been removed from the engine, so `calc-core`/`calc-format` are the only resolvable features.
 
 > Verified injection preview (what the runner prepends when you chat about calc):
 >
@@ -69,7 +73,7 @@ to bind the project and follow the steps.
 
 **Do:** In a new Normal chat, send:
 
-> `What would it take to add a safe divide operation to the calc package?`
+> `What would it take to add a safe arithmetic divide operation to calc-core?`
 
 **Expect (AI behavior is the observable):**
 - The assistant's reply shows it already knows `calc-core` has `Add`/`Subtract`/`Multiply`/`Divide`, treats the **divide-with-zero-guard** commit as the current state, and references the **residual note** (divide-by-zero returns 0; error propagation was deliberately deferred) instead of re-proposing what already exists.
@@ -103,7 +107,7 @@ to bind the project and follow the steps.
 
 **C1 — discussion block is injected.** In a **new** Normal chat send:
 
-> `I'm picking calc divide back up — where did we land on error handling?`
+> `Picking the calc-core arithmetic divide back up — where did we land on error handling?`
 
 **Expect:** the assistant reflects the **seeded discussion** — integer semantics (float division rejected), divide-by-zero returns 0 by preference, and the open question about a future `DivideChecked`. This is the "## Prior discussion" block doing its job alongside the commit history from Test A.
 
@@ -149,7 +153,7 @@ to bind the project and follow the steps.
 
 ## Test E — Conversation-sticky resolution + explicit pivot (Task-161 · V-161-10/11)
 
-**E1 — low-signal prompt inherits the feature.** In a chat about `calc-core` (e.g. "improve divide"), once you have a turn or two, send a low-signal turn: **`try again`** or **`continue`**.
+**E1 — low-signal prompt inherits the feature.** In a chat about `calc-core` (e.g. "improve the calc-core arithmetic divide"), once you have a turn or two, send a low-signal turn: **`try again`** or **`continue`**.
 - **Expect:** the next prompt still injects `## Prior work on "calc-core"` / `## Prior discussion on "calc-core"` (resolution scans back to the last substantive prompt — it does *not* drop to no-context), and a summary is still recorded under `calc-core`, not `unknown`.
 
 **E2 — explicit pivot re-resolves.** In the same chat, send **`now add number formatting helpers`** (a `calc-format` prompt).
