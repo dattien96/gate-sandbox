@@ -3,8 +3,8 @@
   "status": "skipped",
   "skipped": true,
   "skipReason": "engine already initialized for current skill-pack version",
-  "attemptedAt": "2026-06-25T06:29:54Z",
-  "completedAt": "2026-06-25T06:29:54Z",
+  "attemptedAt": "2026-06-25T07:53:34Z",
+  "completedAt": "2026-06-25T07:53:34Z",
   "workingDirectory": "D:\\working\\gate-sandbox",
   "install": {
     "installedPaths": null,
