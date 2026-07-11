@@ -3,6 +3,9 @@ package main
 // Add returns the sum of two integers.
 func Add(a, b int) int { return a + b }
 
+// AddBy2 returns n increased by 2.
+func AddBy2(n int) int { return n + 2 }
+
 // Subtract returns the difference of two integers.
 func Subtract(a, b int) int { return a - b }
 
