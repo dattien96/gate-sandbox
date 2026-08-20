@@ -1,25 +1,25 @@
 [
   {
     "tool": "gitnexus",
-    "version": "1.6.2",
+    "version": "1.4.8",
     "status": "ok",
-    "checked_at": "2026-06-24T08:12:26Z"
+    "checked_at": "2026-08-20T15:09:08Z"
   },
   {
     "tool": "rtk",
     "version": "rtk 0.40.0",
     "status": "ok",
-    "checked_at": "2026-06-24T08:12:26Z"
+    "checked_at": "2026-08-20T15:09:09Z"
   },
   {
     "tool": "node",
-    "version": "v22.17.1",
+    "version": "v18.20.8",
     "status": "ok",
-    "checked_at": "2026-06-24T08:12:26Z"
+    "checked_at": "2026-08-20T15:09:09Z"
   },
   {
     "tool": "skill_pack",
     "status": "ok",
-    "checked_at": "2026-06-24T08:12:26Z"
+    "checked_at": "2026-08-20T15:09:09Z"
   }
 ]

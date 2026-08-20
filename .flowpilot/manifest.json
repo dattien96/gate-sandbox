@@ -1,12 +1,17 @@
 [
   {
-    "path": "D:\\working\\gate-sandbox\\.flowpilot\\ledger\\feature_history.ndjson",
-    "sha256": "79e6cbb366671c835a1e85bfca9b47579daa8100eec15794e3cd1c141be2b745",
-    "size_bytes": 224
+    "path": "/Users/tiendat/Desktop/BE/gate-sandbox/.flowpilot/ledger/feature_history.ndjson",
+    "sha256": "f5d215cf0d4d7260cd426a6a024d3bfddc7272b9e607516289d10e9790a9c66d",
+    "size_bytes": 5964
   },
   {
-    "path": "D:\\working\\gate-sandbox\\.flowpilot\\catalog\\features.ndjson",
-    "sha256": "4f045f2ec7215726371ee549a4dc038f488013e59013f30d9006c4e0972517f5",
-    "size_bytes": 273
+    "path": "/Users/tiendat/Desktop/BE/gate-sandbox/.flowpilot/ledger/chat_summary.ndjson",
+    "sha256": "b72c8706e8065cc483b36d0f0aeaebce6a510db10d77138118865153b049b33c",
+    "size_bytes": 1180
+  },
+  {
+    "path": "/Users/tiendat/Desktop/BE/gate-sandbox/.flowpilot/catalog/features.ndjson",
+    "sha256": "237eb50ab1eb9a14bc16f41c2358ee3ddb870ad441d9986bee4d4a2bca3f951a",
+    "size_bytes": 759
   }
 ]

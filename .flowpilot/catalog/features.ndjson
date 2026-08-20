@@ -1,2 +1,3 @@
-{"feature_key":"calc-core","title":"","summary":"arithmetic operations in calc.go","keywords":["calc","core","arithmetic","operations"],"file_globs":["calc.go","change-audit/**"],"doc_refs":null}
-{"feature_key":"calc-format","title":"","summary":"number formatting helpers in format.go","keywords":["calc","format","number","formatting","helpers"],"file_globs":["format.go","change-audit/**"],"doc_refs":null}
+{"feature_key":"calc-core","title":"","summary":"arithmetic operations in calc.go","keywords":["calc","core","arithmetic","operations"],"file_globs":["calc.go","calc_test.go","change-audit/**","requirements/08-Task/done/**","requirements/09-BugFix/done/**"],"doc_refs":null}
+{"feature_key":"calc-format","title":"","summary":"number formatting helpers in format.go","keywords":["calc","format","number","formatting","helpers"],"file_globs":["change-audit/**","format.go"],"doc_refs":null}
+{"feature_key":"sandbox-meta","title":"","summary":"repo scaffolding and fixture upkeep only","keywords":["sandbox","meta","repo","scaffolding","fixture","upkeep","only"],"file_globs":[".flowpilot/ledger/**","CP-37-E2E-TEST-GUIDE.md","change-audit/**"],"doc_refs":null}
