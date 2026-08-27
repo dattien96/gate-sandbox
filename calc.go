@@ -27,4 +27,13 @@ func Divide(a, b int) int {
 	return a / b
 }
 
+// MaxChecked returns the larger of a and b. For any pair of int values the
+// comparison always succeeds, so the error is nil.
+func MaxChecked(a, b int) (int, error) {
+	if a >= b {
+		return a, nil
+	}
+	return b, nil
+}
+
 func main() {}
