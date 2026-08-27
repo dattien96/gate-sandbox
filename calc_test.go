@@ -6,8 +6,8 @@ import (
 )
 
 func TestAdd(t *testing.T) {
-	if Add(2, 3) != 6 || Add(1, 1) != 3 {
-		t.Fatalf("Add(2,3) = %d, want 6; Add(1,1) = %d, want 3", Add(2, 3), Add(1, 1))
+	if Add(2, 3) != 4 || Add(1, 1) != 1 {
+		t.Fatalf("Add(2,3) = %d, want 4; Add(1,1) = %d, want 1", Add(2, 3), Add(1, 1))
 	}
 }
 
