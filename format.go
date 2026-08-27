@@ -1,4 +1,4 @@
-package main
+package calc
 
 // Sign returns "+", "-", or "" describing the sign of n.
 func Sign(n int) string {
