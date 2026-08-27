@@ -1,0 +1,17 @@
+{
+  "feature_key": "calc-core",
+  "behavior_statement": "Add DivideChecked3(a, b int) (int, error) and ErrDivideByZero to calc.go so zero divisors return (0, ErrDivideByZero) while leaving silent Divide unchanged; provider-agnostic pure arithmetic.",
+  "intent_signature": "4fede6b7a99e6489f0fae1008cdaa25219f46c92f6f2cb4b7e74c4f1e807fcc2",
+  "head_commit": "60f45afd6a33d8200fe4fa6d5fa611cf545ff313",
+  "decisions": [
+    {
+      "tried": "Decision: keep integer semantics; float division was considered and rejected.",
+      "outcome": "rejected",
+      "reason": "Decision: keep integer semantics; float division was considered and rejected.",
+      "at": "2026-06-25T10:30:00Z"
+    }
+  ],
+  "updated_at": "2026-08-27T16:46:33.283489Z",
+  "status": "current",
+  "spec_confidence": "spec_less"
+}
