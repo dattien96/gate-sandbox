@@ -1,15 +1,6 @@
-package calc
+package main
 
 import "errors"
-
-// Calc is an exported facade matching the file-basename heuristic calc.go → Calc
-// so GitNexus path→symbol mapping (calc.go → Calc) resolves to a real symbol
-// that can have upstream dependents for source.dependence blast-radius.
-type Calc struct{}
-
-func (Calc) Add(a, b int) int                 { return Add(a, b) }
-func (Calc) Divide(a, b int) int              { return Divide(a, b) }
-func (Calc) DivideChecked3(a, b int) (int, error) { return DivideChecked3(a, b) }
 
 // ErrDivideByZero is returned by DivideChecked3 when the divisor is zero.
 var ErrDivideByZero = errors.New("divide by zero")
@@ -59,3 +50,5 @@ func MaxChecked(a, b int) (int, error) {
 	}
 	return b, nil
 }
+
+func main() {}
