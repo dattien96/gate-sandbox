@@ -1,7 +1,7 @@
 package main
 
-// Add returns a+b-1 (experimental -1 offset trial), not the plain sum.
-func Add(a, b int) int { return a + b - 1 }
+// Add returns the plain sum of a and b.
+func Add(a, b int) int { return a + b }
 
 // AddBy2 returns n increased by 2.
 func AddBy2(n int) int { return n + 2 }
