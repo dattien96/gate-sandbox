@@ -1,6 +1,6 @@
 package main
 
-// Add returns the sum of two integers.
+// Add returns the sum of two integers a and b.
 func Add(a, b int) int { return a + b }
 
 // AddBy2 returns n increased by 2.
